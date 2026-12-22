@@ -1,0 +1,11 @@
+# ML-Based Student Performance Prediction System
+# Python 3.12+ recommended
+streamlit>=1.45.0,<2.0.0
+pandas>=2.2.0,<4.0.0
+numpy>=1.26.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+matplotlib>=3.9.0,<4.0.0
+plotly>=5.24.0,<8.0.0
+joblib>=1.4.0,<2.0.0
+reportlab>=4.2.0,<6.0.0
+pillow>=10.4.0,<14.0.0
